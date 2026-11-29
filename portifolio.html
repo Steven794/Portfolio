@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <title>Portfólio</title>
+</head>
+<body>
+
+    <header>
+        <nav class="header">
+            <a href="#inicio" class="logo">Dev<span>.</span></a>
+            <ul id="navlinks"> 
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#habilidade">Habilidades</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            <button id="mudanca_tema" class="icone_botao">
+                <i data-lucide="moon"></i>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="secao" id="apresentacao">
+            <i data-lucide="circle-user-round"></i>
+
+            <h1>Olá, sou Steven Xu</h1>
+            <h2>Estudante de Ciência da Computação</h2>
+            <p>Tenho interesse em tecnologia, desenvolvimento de softwares e de cybersegurança. 
+            Estou sempre <br>buscando aprender novas tecnologias e desenvolver projetos que resolvam problemas reais.</p>
+        </section>
+
+        <section class="secao" id="sobre">
+            <div id="sobre_mim_informacao">
+                <h2>01 / SOBRE MIM <i data-lucide="book-user"></i></h2>
+                <p>Sou estudante de Ciência da Computação e apaixonado por tecnologia e inovação. 
+                <br>Tenho interesse em desenvolvimento de software, programação e construção de 
+                <br>aplicações.<br><br>Busco constantemente aprimorar meus conhecimentos, desenvolver 
+                <br>minhas habilidades técnicas e participar de projetos que proporcionem 
+                <br>experiências práticas.<br><br>Meu objetivo é evoluir profissionalmente na área de 
+                <br>tecnologia e contribuir para o desenvolvimento de soluções úteis e eficientes.</p>
+            </div>
+
+            <div class="coluna-baloes">
+                <div class="balao">
+                    <p><i data-lucide="graduation-cap"></i> Formação</p>
+                    <h3>Ciência da Computação</h3>
+                </div>
+
+                <div class="balao">
+                    <p><i data-lucide="map-pin"></i> Localização</p>
+                    <h3>Recife, Pernambuco</h3>
+                </div>
+
+                <div class="balao">
+                    <p><i data-lucide="locate-fixed"></i> Objetivo</p>
+                    <h3>Ficar proficiente no meu curso</h3>
+                </div>
+            </div>
+        </section>
+
+        <section class="secao" id="projetos">
+            <h2>02 / PROJETOS <i data-lucide="projector"></i></h2>
+            <p>Alguns projetos desenvolvidos durante minha jornada.</p>
+
+            <div class="balao">
+                <p><i data-lucide="bus"></i> <strong>Totem Inteligente</strong></p>
+                <h3>Sistema inteligente para paradas de ônibus,
+                <br>com informações de linhas, destinos e 
+                <br>previsão de chegada dos veículos.</h3>
+
+                <a href="#" class="btn-projeto">Site do Projeto</a>
+            </div>
+        </section>
+
+        <section class="secao" id="habilidade">
+            <h2>03 / MINHAS HABILIDADES <i data-lucide="book-open-text"></i></h2>
+            <p>Ferramentas e linguagens que estudo e utilizo.</p>
+
+            <div class="grade-habilidades">
+                <div class="balao_habilidades">
+                    <h3>Python</h3>
+                    <p>Programação e desenvolvimento.</p>
+                </div>
+
+                <div class="balao_habilidades">
+                    <h3>JavaScript</h3>
+                    <p>Interatividade e lógica de programação.</p>
+                </div>
+                
+                <div class="balao_habilidades">
+                    <h3>SQL</h3>
+                    <p>Banco de dados e consultas.</p>
+                </div>
+                
+                <div class="balao_habilidades">
+                    <h3>Git / Github</h3>
+                    <p>Versionamento de código.</p>
+                </div>
+
+                <div class="balao_habilidades">
+                    <h3>Django</h3>
+                    <p>Framework python para criar web sites.</p>
+                </div>
+
+                <div class="balao_habilidades">
+                    <h3>Arduino</h3>
+                    <p>Plataforma aberta de prototipagem eletrônica.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="secao" id="formacao">
+            <h2>04 / Minhas Formações <i data-lucide="graduation-cap"></i></h2>
+            
+            <div class="balao">
+                <p><i data-lucide="graduation-cap"></i> Em andamento...</p>
+                <h3>Bacharelado em Ciência da Computação</h3>
+                <p>CESAR School — Recife, PE</p>
+                <p>Formação voltada à computação, programação, desenvolvimento de sistemas e tecnologia.</p>
+            </div>
+        </section>
+
+        <section class="secao" id="contato">
+            <h2>05 / CONTATO <i data-lucide="smartphone"></i></h2>
+            <a href="https://github.com/Steven794"><i class="devicon-github-original"></i></a>
+            <a href="https://www.linkedin.com/in/steven-xu-89130a412/"><i class="devicon-linkedin-plain"></i></a>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <a href="#navlinks" class="logo">Dev<span>.</span></a>
+        <p>© <span id="ano"></span> Steven Xu. Todos os direitos reservados.</p>
+    </footer>
+    
+    <script src="JavaScript/script.js"></script>
+</body>
+</html>

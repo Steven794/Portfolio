@@ -1,0 +1,147 @@
+/* === SEU CÓDIGO ATUAL (MANTIDO) === */
+:root {
+    --bg: #0b1120;
+    --text: #f1f5f9;
+    --card-bg: #1e293b; /* Fundo escuro para os balões */
+    --border: #475569;  /* Borda escura */
+}
+
+body.light-theme {
+    --bg: #f8fafc;
+    --text: #172033;
+    --card-bg: #ffffff; /* Fundo branco para os balões no tema claro */
+    --border: #cbd5e1;  /* Borda cinza suave no tema claro */
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    transition: background-color 0.3s, color 0.3s;
+    font-family: sans-serif;
+    margin: 0;
+    
+    font-size: 18px;    /* Aumenta o tamanho base das letras (padrão é 16px) */
+    line-height: 1.6;   /* Melhora o espaçamento entre as linhas */
+}
+
+/* === NOVO CÓDIGO ADICIONADO PARA ALINHAR O MENU === */
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+header {
+    border-bottom: 1px solid #243249;
+}
+
+.header {
+    width: min(1120px, 90%);
+    margin: auto;
+    min-height: 75px;
+    
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.footer {
+    border-bottom: 1px solid #243249;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 800;
+}
+
+.logo span {
+    color: #38bdf8;
+}
+
+#navlinks {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    padding: 0;
+    margin: 0;
+}
+
+#navlinks a {
+    color: #94a3b8;
+    font-size: 0.95rem;
+    transition: color 0.3s;
+}
+
+#navlinks a:hover {
+    color: #38bdf8;
+}
+
+.icone_botao {
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    background: var(--card-bg); /* Usa a variável em vez de cor fixa */
+    border: 1px solid var(--border);
+    color: var(--text);
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* 1. SEPARAR MAIS AS SEÇÕES E CENTRALIZAR NA TELA */
+.secao {
+    width: min(1120px, 90%);
+    margin: 80px auto; /* 80px de distância em cima e embaixo, centralizado nas laterais */
+}
+
+/* 2. JOGAR OS BALÕES DO "SOBRE MIM" PARA A DIREITA E SEPARÁ-LOS */
+#sobre {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start; /* Nivela os dois lados pelo topo */
+    gap: 40px;
+}
+
+.coluna-baloes {
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* Separa os 3 balões que estavam grudados */
+    width: 320px;
+}
+
+/* 3. ORGANIZAR HABILIDADES DE 3 EM 3 */
+.grade-habilidades {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Cria 3 colunas iguais (3 em cima, 3 embaixo) */
+    gap: 20px;                             /* Espaço entre cada caixinha */
+    margin-top: 25px;
+}
+
+.balao_habilidades,
+.balao {
+    background-color: var(--card-bg); /* Muda para branco automaticamente no tema claro */
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+}
+
+#formacao .balao {
+    max-width: 500px;
+    margin: 30px auto 0 auto; /* O "auto" nas laterais joga o balão amarelo para o meio */
+}
+
+#sobre_mim_informacao h5 {
+    margin-top: 0;
+}
+
+#contato i {
+    font-size: 2.2rem;  /* Aumenta o tamanho dos ícones */
+    margin-right: 15px; /* Dá um espaço entre o GitHub e o LinkedIn */
+    display: inline-block;
+    margin-top: 10px;
+    transition: color 0.3s, transform 0.3s;
+}
+
+#contato i:hover {
+    color: #38bdf8;
+    transform: translateY(-3px); /* Efeito leve ao passar o mouse */
+}

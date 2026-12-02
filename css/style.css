@@ -188,11 +188,22 @@ header {
 }
 
 .foto-perfil {
-    width: 180px;
-    height: 180px;
+    width: 240px;
+    height: 240px;
     border-radius: 50%;
     object-fit: cover;
     object-position: center top;
     border: 3px solid #38bdf8;
-    margin-bottom: 15px;
+    flex-shrink: 0;
+}
+
+#apresentacao {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.texto-apresentacao {
+    flex: 1;
 }

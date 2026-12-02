@@ -1,15 +1,32 @@
 :root {
     --bg: #0b1120;
     --text: #f1f5f9;
-    --card-bg: #1e293b; 
-    --border: #475569;  
+    --card-bg: #1e293b; /* Fundo escuro para os balões */
+    --border: #475569;  /* Borda escura */
 }
 
 body.light-theme {
     --bg: #f8fafc;
     --text: #172033;
-    --card-bg: #ffffff; 
-    --border: #cbd5e1;  
+    --card-bg: #ffffff; /* Fundo branco para os balões no tema claro */
+    --border: #cbd5e1;  /* Borda cinza suave no tema claro */
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.icone_botao {
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    background: var(--card-bg); /* Usa a variável em vez de cor fixa */
+    border: 1px solid var(--border);
+    color: var(--text);
+    border-radius: 10px;
+    cursor: pointer;
 }
 
 body {
@@ -19,13 +36,8 @@ body {
     font-family: sans-serif;
     margin: 0;
     
-    font-size: 18px;    
-    line-height: 1.6; 
-}
-
-a {
-    text-decoration: none;
-    color: inherit;
+    font-size: 18px;    /* Aumenta o tamanho base das letras (padrão é 16px) */
+    line-height: 1.6;   /* Melhora o espaçamento entre as linhas */
 }
 
 header {
@@ -46,6 +58,13 @@ header {
     justify-content: space-between;
 }
 
+.balao_habilidades {
+    background-color: var(--card-bg); /* Muda para branco automaticamente no tema claro */
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+}
+
 .footer {
     border-top: 1px solid #243249;
     margin-top: 80px;
@@ -62,6 +81,29 @@ header {
 
 .logo span {
     color: #38bdf8;
+}
+
+#navlinks {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    padding: 0;
+    margin: 0;
+}
+
+#navlinks a {
+    color: #94a3b8;
+    font-size: 0.95rem;
+    transition: color 0.3s;
+}
+
+#navlinks a:hover {
+    color: #38bdf8;
+}
+
+.secao-projetos {
+    width: min(1120px, 90%);
+    margin: 80px auto;
 }
 
 .baloes {
@@ -90,9 +132,4 @@ header {
 
 .btn-projeto:hover {
     background-color: #38bdf8;
-}
-
-.secao-projetos {
-    width: min(1120px, 90%);
-    margin: 80px auto;
 }
